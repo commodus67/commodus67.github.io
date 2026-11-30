@@ -105,83 +105,84 @@ gtag('config', 'G-1XML9M4WYT', gaInternal ? { traffic_type: 'internal' } : {});
 </div>
 
 <script id="payload" type="application/json">{
- "generatedAt": "2026-11-03T16:01:44.974Z",
- "n": 444,
+ "generatedAt": "2026-11-29T19:28:33.096670+00:00",
+ "n": 672,
  "periodStart": "2026-10-12T16:30:00Z",
- "periodEnd": "2026-11-02T20:51:42Z",
+ "periodEnd": "2026-11-29T19:28:28Z",
  "leagueCounts": {
-  "ita.1": 41,
-  "nor.1": 25,
-  "bra.2": 32,
-  "eng.1": 30,
-  "esp.1": 31,
-  "mex.2": 25,
-  "col.1": 36,
-  "usa.usl.1": 36,
-  "usa.1": 75,
-  "ger.1": 27,
-  "fra.1": 26,
-  "uru.1": 23,
-  "mex.1": 37
+  "ita.1": 59,
+  "nor.1": 39,
+  "bra.2": 57,
+  "eng.1": 51,
+  "esp.1": 50,
+  "mex.2": 38,
+  "col.1": 59,
+  "usa.usl.1": 42,
+  "usa.1": 102,
+  "ger.1": 43,
+  "fra.1": 44,
+  "uru.1": 35,
+  "mex.1": 53
  },
  "outcomes": {
-  "home": 210,
-  "draw": 97,
-  "away": 137
+  "home": 314,
+  "draw": 151,
+  "away": 207
  },
- "accuracy": 0.5337837837837838,
- "accuracyMarginOfError95": 0.04640245539261883,
- "baselineHomeAccuracy": 0.47297297297297297,
+ "accuracy": 0.53125,
+ "accuracyMarginOfError95": 0.037730411929569496,
+ "baselineHomeAccuracy": 0.46726190476190477,
  "baselineUniformBrier": 0.6666666666666666,
  "baselineUniformLogloss": 1.0986122886681098,
- "brier": 0.5926623111761424,
- "logloss": 0.9942593343870044,
+ "brier": 0.5891604601884254,
+ "logloss": 0.9892825517929966,
  "dataQuality": {
   "full": {
-   "n": 417,
-   "correct": 226
+   "n": 638,
+   "correct": 341
   },
   "partial-low-sample": {
-   "n": 27,
-   "correct": 11
+   "n": 34,
+   "correct": 16
   }
  },
  "over25": {
-  "n": 444,
-  "accuracy": 0.5923423423423423,
-  "brier": 0.24396377721105184,
-  "logloss": 0.6821281268116741,
-  "actualRate": 0.5585585585585585
+  "n": 672,
+  "accuracy": 0.5803571428571429,
+  "brier": 0.24609500043020696,
+  "logloss": 0.6868058942020498,
+  "actualRate": 0.5535714285714286
  },
  "btts": {
-  "n": 444,
-  "accuracy": 0.5833333333333334,
-  "brier": 0.24848986863001138,
-  "logloss": 0.6907473306906446,
-  "actualRate": 0.5698198198198198
+  "n": 672,
+  "accuracy": 0.5580357142857143,
+  "brier": 0.24901250583047446,
+  "logloss": 0.6917400213889112,
+  "actualRate": 0.5580357142857143
  },
  "kalshi": {
-  "n": 290,
+  "n": 433,
   "model": {
-   "accuracy": 0.5379310344827586,
-   "brier": 0.5890751972788482,
-   "logloss": 0.9886738013926829
+   "accuracy": 0.5404157043879908,
+   "brier": 0.5890095970707391,
+   "logloss": 0.9893930049896451
   },
   "market": {
-   "accuracy": 0.5620689655172414,
-   "brier": 0.5771602503957961,
-   "logloss": 0.969487625027043
+   "accuracy": 0.5612009237875288,
+   "brier": 0.5754268899082999,
+   "logloss": 0.9689894045409303
   }
  }
 }
 </script>
 <script>
 (function(){
-  var raw = document.getElementById('payload').textContent.trim();
-  var data;
-  try { data = JSON.parse(raw); } catch (e) { data = null; }
   var app = document.getElementById('app');
 
+  var fallback = null;
+  try { fallback = JSON.parse(document.getElementById('payload').textContent.trim()); } catch (e) { fallback = null; }
+
+  function render(data){
   if (!data || !data.n) {
     app.innerHTML = '<div class="card"><p class="note">No settled matches yet. Check back once the first batch of predictions has been scored against final results.</p></div>';
     return;
@@ -268,6 +269,12 @@ gtag('config', 'G-1XML9M4WYT', gaInternal ? { traffic_type: 'internal' } : {});
   }
 
   app.innerHTML = html;
+  }
+
+  fetch('data/track_stats.json', {cache: 'no-store'})
+    .then(function(r){ if (!r.ok) throw new Error('bad status ' + r.status); return r.json(); })
+    .then(function(data){ render(data); })
+    .catch(function(){ render(fallback); });
 })();
 </script>
 </body>
