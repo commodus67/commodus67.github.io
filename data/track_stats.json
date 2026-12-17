@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T20:23:42.993423+00:00",
- "n": 843,
+ "generatedAt": "2026-12-17T17:17:27.225758+00:00",
+ "n": 844,
  "periodStart": "2026-10-12T16:30:00Z",
- "periodEnd": "2026-12-15T08:50:30Z",
+ "periodEnd": "2026-12-17T17:17:26Z",
  "leagueCounts": {
   "ita.1": 83,
   "nor.1": 57,
@@ -10,7 +10,7 @@
   "eng.1": 82,
   "esp.1": 76,
   "mex.2": 38,
-  "col.1": 73,
+  "col.1": 74,
   "usa.usl.1": 42,
   "usa.1": 111,
   "ger.1": 63,
@@ -21,18 +21,18 @@
  "outcomes": {
   "home": 395,
   "draw": 195,
-  "away": 253
+  "away": 254
  },
- "accuracy": 0.5172004744958482,
- "accuracyMarginOfError95": 0.03373301494048682,
- "baselineHomeAccuracy": 0.46856465005931197,
+ "accuracy": 0.5165876777251185,
+ "accuracyMarginOfError95": 0.033714422703694756,
+ "baselineHomeAccuracy": 0.46800947867298576,
  "baselineUniformBrier": 0.6666666666666666,
  "baselineUniformLogloss": 1.0986122886681098,
- "brier": 0.5926830541417127,
- "logloss": 0.9942320845427266,
+ "brier": 0.5929778610303885,
+ "logloss": 0.9946674306386515,
  "dataQuality": {
   "full": {
-   "n": 809,
+   "n": 810,
    "correct": 420
   },
   "partial-low-sample": {
@@ -41,18 +41,18 @@
   }
  },
  "over25": {
-  "n": 843,
-  "accuracy": 0.5883748517200474,
-  "brier": 0.24254366620810694,
-  "logloss": 0.6793385815252686,
-  "actualRate": 0.5634638196915777
+  "n": 844,
+  "accuracy": 0.5876777251184834,
+  "brier": 0.24272722041853453,
+  "logloss": 0.6797131342862611,
+  "actualRate": 0.5639810426540285
  },
  "btts": {
-  "n": 843,
-  "accuracy": 0.5575326215895611,
-  "brier": 0.24681685326265945,
-  "logloss": 0.6870647162528339,
-  "actualRate": 0.5634638196915777
+  "n": 844,
+  "accuracy": 0.556872037914692,
+  "brier": 0.24690846169668945,
+  "logloss": 0.6872487728680361,
+  "actualRate": 0.5639810426540285
  },
  "kalshi": {
   "n": 547,
