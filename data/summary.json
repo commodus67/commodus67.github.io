@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T17:53:05Z",
+  "updated": "2026-12-25T17:53:58Z",
   "first_frozen": "2026-10-12T16:12:42Z",
-  "frozen_total": 896,
-  "open": 0,
+  "frozen_total": 903,
+  "open": 7,
   "all": {
     "n": 884,
     "accuracy_1x2": 0.5238,
@@ -210,6 +210,6 @@
       "accuracy_1x2": 0.5472
     }
   },
-  "kalshi_attached_open": 0,
+  "kalshi_attached_open": 7,
   "note": "Probabilities are frozen before kickoff; git history dates every row. Reference = fixed 45/27/28 home/draw/away prior. Simulation and data. Not tips."
 }
