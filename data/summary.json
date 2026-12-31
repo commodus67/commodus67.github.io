@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-30T23:11:59Z",
+  "updated": "2026-12-31T18:55:41Z",
   "first_frozen": "2026-10-12T16:12:42Z",
-  "frozen_total": 916,
-  "open": 2,
+  "frozen_total": 917,
+  "open": 1,
   "all": {
-    "n": 902,
-    "accuracy_1x2": 0.5233,
+    "n": 904,
+    "accuracy_1x2": 0.5243,
     "margin_95": 0.0326,
-    "baseline_always_home": 0.4656,
-    "brier_1x2": 0.5898,
-    "brier_reference": 0.6401,
-    "log_loss_1x2": 0.9898,
-    "log_loss_reference": 1.0604,
-    "accuracy_over25": 0.5854,
-    "accuracy_btts": 0.5532
+    "baseline_always_home": 0.4646,
+    "brier_1x2": 0.5894,
+    "brier_reference": 0.6404,
+    "log_loss_1x2": 0.9892,
+    "log_loss_reference": 1.0609,
+    "accuracy_over25": 0.5863,
+    "accuracy_btts": 0.5531
   },
   "full_data_only": {
-    "n": 868,
-    "accuracy_1x2": 0.5253,
+    "n": 870,
+    "accuracy_1x2": 0.5264,
     "margin_95": 0.0332,
-    "baseline_always_home": 0.4643,
-    "brier_1x2": 0.5894,
-    "brier_reference": 0.6405,
-    "log_loss_1x2": 0.9893,
-    "log_loss_reference": 1.0609,
-    "accuracy_over25": 0.5876,
-    "accuracy_btts": 0.5553
+    "baseline_always_home": 0.4632,
+    "brier_1x2": 0.5889,
+    "brier_reference": 0.6408,
+    "log_loss_1x2": 0.9888,
+    "log_loss_reference": 1.0614,
+    "accuracy_over25": 0.5885,
+    "accuracy_btts": 0.5552
   },
   "low_data_only": {
     "n": 34,
@@ -65,16 +65,16 @@
       "accuracy_btts": 0.4324
     },
     "eng.1": {
-      "n": 110,
-      "accuracy_1x2": 0.5091,
-      "margin_95": 0.0934,
-      "baseline_always_home": 0.4182,
-      "brier_1x2": 0.604,
-      "brier_reference": 0.6573,
-      "log_loss_1x2": 1.0075,
-      "log_loss_reference": 1.0848,
-      "accuracy_over25": 0.5455,
-      "accuracy_btts": 0.4364
+      "n": 112,
+      "accuracy_1x2": 0.5179,
+      "margin_95": 0.0925,
+      "baseline_always_home": 0.4107,
+      "brier_1x2": 0.6005,
+      "brier_reference": 0.6597,
+      "log_loss_1x2": 1.0027,
+      "log_loss_reference": 1.0882,
+      "accuracy_over25": 0.5536,
+      "accuracy_btts": 0.4375
     },
     "esp.1": {
       "n": 86,
@@ -198,18 +198,18 @@
     }
   },
   "model_vs_kalshi": {
-    "n": 601,
+    "n": 603,
     "model": {
-      "brier_1x2": 0.5896,
-      "log_loss_1x2": 0.9901,
-      "accuracy_1x2": 0.5341
+      "brier_1x2": 0.5891,
+      "log_loss_1x2": 0.9893,
+      "accuracy_1x2": 0.5357
     },
     "market": {
-      "brier_1x2": 0.5787,
-      "log_loss_1x2": 0.9737,
-      "accuracy_1x2": 0.5491
+      "brier_1x2": 0.5782,
+      "log_loss_1x2": 0.973,
+      "accuracy_1x2": 0.5489
     }
   },
-  "kalshi_attached_open": 2,
+  "kalshi_attached_open": 1,
   "note": "Probabilities are frozen before kickoff; git history dates every row. Reference = fixed 45/27/28 home/draw/away prior. Simulation and data. Not tips."
 }
